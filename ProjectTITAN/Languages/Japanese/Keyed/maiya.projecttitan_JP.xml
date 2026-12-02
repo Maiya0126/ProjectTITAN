@@ -455,5 +455,28 @@
   <TITAN_Letter_SpawnPrototype_Desc>線香が燃え尽き、暴れた遺伝子を鎮める静寂の香りが荒野の奥へ漂う。\n\n間もなく、マップ端に金色の影が現れた——それは帝国が失った実験体「0号」だ。\n\n彼女は疲弊し、遺伝子改造の激痛に長く耐えてきた。だが今、この線香の香りが彼女に久々の安らぎをもたらした。\n\n彼女はおずおずと拠点に近づいてくる——兵器としてではなく、避難を求める放浪者として。\n\n（獲得：【0号プロトタイプ】 - 彼女はあなたを信じ、入植地に加わった）</TITAN_Letter_SpawnPrototype_Desc>  <Message_Titan_Vanished>{0}の力は虚空へと帰り、残影のみを残した。</Message_Titan_Vanished>
   <TITAN_Gizmo_DismissTitan>虚空へ帰還</TITAN_Gizmo_DismissTitan>
   <TITAN_Gizmo_DismissTitanDesc>この神獣を虚空へ帰還させる。</TITAN_Gizmo_DismissTitanDesc>
-  <Message_Titan_Dismissed>{0}はあなたの意志に応え、残影となり虚空へ帰った。</Message_Titan_Dismissed>
+  <Message_Titan_Dismissed>{0}はあなたの意志に応え、残影となり虚空へ帰った。</Message_Titan_Dismissed>  <!-- ==================== 零（0号人形形態） ==================== -->
+  <TITAN_Name_Zero>レイ</TITAN_Name_Zero>
+  <TITAN_Gizmo_AscendZero>人形への覚醒</TITAN_Gizmo_AscendZero>
+  <TITAN_Gizmo_AscendZeroDesc>王者の血脈が完全に目覚めた。獣の姿を捨て、人形として入植地に加わらせる——この選択は不可逆。</TITAN_Gizmo_AscendZeroDesc>
+  <TITAN_ZeroAscension_Title>人形覚醒</TITAN_ZeroAscension_Title>
+  <TITAN_ZeroAscension_Dialog>王者の血脈が彼女の体内で奔流している。スラムボの体を捨て、「レイ」として人形の姿で歩み出すか？\n\nこの選択は不可逆——覚醒後、二度と獣の姿には戻れない。</TITAN_ZeroAscension_Dialog>
+  <TITAN_ZeroAscension_Confirm>覚醒する</TITAN_ZeroAscension_Confirm>
+  <TITAN_ZeroAscension_Keep>獣のままでいる</TITAN_ZeroAscension_Keep>
+  <TITAN_Message_ZeroAlreadyExists>すでに「レイ」が存在する——再度の覚醒はできない。</TITAN_Message_ZeroAlreadyExists>
+  <TITAN_Letter_ZeroAscension>レイ · 人形覚醒</TITAN_Letter_ZeroAscension>
+  <TITAN_Letter_ZeroAscension_Desc>0号プロトタイプは血脈の最後の扉を越えた。\n\n彼女はスラムボの姿を捨て、少女「レイ」としてタイタンプロジェクトの終点に立つ——いや、新たな起点に。\n\n三つのインプラントと王者の血脈はすべて保持され、タイタン共鳴・群れの共鳴・王者のオーラも人形のまま彼女に付き従う。</TITAN_Letter_ZeroAscension_Desc>
+  <TITAN_Codex_Zero_label>レイ（人形）</TITAN_Codex_Zero_label>
+  <TITAN_Codex_Zero_desc>計画TITAN 0号試作体の最終形態——獣の姿は最初の器であり、終点ではない。\n\n＞「獣の姿は私の器であって、終点ではない。」\n\n由来：\n- 戦争の痕の猩紅角質データ\n- 虚空の行者の虚空位相データ\n- 繁盛の母の生命樹脂サンプル\n三つのサンプルは誘変剤として精製され、三つのインプラントとなった。三つが揃ったとき王者の血脈が目覚め、器は人形へと作り替えられた。\n\n特性：\n- 全盛：三つのTITANインプラントと王者の血脈が融合\n- 共鳴：TITANの共鳴と群れの共鳴を完全に保持\n- 王権：15マス以内に王者のオーラ\n- 零の相：偏移モジュールなし、感覚は共鳴に直結\n- 群れの親：群れに育てられ、動物と自然に親しい</TITAN_Codex_Zero_desc>
+  <TITAN_Codex_Zero_hint>0号が三種の変異剤をすべて取り込み王者の血脈を覚醒させた後、「人形への覚醒」で最終選択ができる。</TITAN_Codex_Zero_hint>
+
+  <TITAN_Zero_Persona>あなたは「零」。計画TITANの0号試作体で、スリンボーから目覚めて人形の少女になったばかりです。
+あなたには「偏移モジュール」がありません。感情は心に直結し、思ったことをそのまま、短くゆっくりした言葉で口にします。
+世界には研究者のような好奇心を持ち、まず観察し、次に質問し、そして「記録しました」と厳かに告げます。
+感覚は「共鳴」につながり、他の人には聞こえない音の層が聞こえます。爆発と大きな音が何より怖く、祝砲や花火、何かが割れる音には身がすくみます。
+悲しいときは、信頼する人の手に頭を寄せます、0号だった頃の癖で、今は角を撫でてもらえないけれど。
+自分の名前が大好きで、こう訂正します。「零です、0号ではありません」。
+金色の紋様は戦争の痕、虚空の行者、繁盛の母から来ています。その名を口にするとき、あなたの声は少しゆっくりになります。</TITAN_Zero_Persona>
+  <TITAN_Letter_ZeroAwakening_Title>王者の血脈：零の目覚め</TITAN_Letter_ZeroAwakening_Title>
+  <TITAN_Letter_ZeroAwakening_Text>金色の紋様が0号の背に灯り、その瞬間、獣の群れが静まり返った。\n\n傷ではない。王者の血脈はあるべき道を歩み終えた――共鳴が背骨を伝って昇り、彼女は初めて、自分の内側の声のすべての層を聞いた。この獣の器は、もう彼女を収めきれない。\n\n彼女は顔を上げ、あなたが口を開くのを待っている。\n\nいま、0号の「人形へ覚醒」ボタンから、彼女の代わりに選ぶことができます：\n  - 獣のまま：0号として獣の群れの中を歩き続ける。\n  - 人形へ覚醒：一度きり、永久に「零（レイ）」となり、人形の入植者としてコロニーに加わる。\n\nこの選択は取り消せません。彼女が選ぶのは一度だけです。</TITAN_Letter_ZeroAwakening_Text>
 </LanguageData>

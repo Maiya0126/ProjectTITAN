@@ -458,5 +458,28 @@
   <TITAN_Letter_SpawnPrototype_Desc>香薰燃尽，一股能够安抚狂暴基因的宁静气息飘向了荒野深处。\n\n不久后，地图边缘出现了一个金色的身影——那是帝国丢失的实验体"0号"。\n\n她看起来疲惫不堪，长期忍受着基因改造带来的剧痛。但此刻，你的香薰让她第一次感受到了久违的安宁。\n\n她怯生生地向殖民地走来，不是作为兵器，而是作为一个寻求庇护的流浪者。\n\n(已获得：【0号原型体】 - 她信任你，并加入了殖民地)</TITAN_Letter_SpawnPrototype_Desc>  <Message_Titan_Vanished>{0}的力量回归了虚空，只留下了一片残影。</Message_Titan_Vanished>
   <TITAN_Gizmo_DismissTitan>返回虚空 (Return to Void)</TITAN_Gizmo_DismissTitan>
   <TITAN_Gizmo_DismissTitanDesc>让这只神兽提前返回虚空。</TITAN_Gizmo_DismissTitanDesc>
-  <Message_Titan_Dismissed>{0}响应了你的意愿，化作残影回归虚空。</Message_Titan_Dismissed>
+  <Message_Titan_Dismissed>{0}响应了你的意愿，化作残影回归虚空。</Message_Titan_Dismissed>  <!-- ==================== 零（0号人形形态） ==================== -->
+  <TITAN_Name_Zero>零</TITAN_Name_Zero>
+  <TITAN_Gizmo_AscendZero>觉醒人形</TITAN_Gizmo_AscendZero>
+  <TITAN_Gizmo_AscendZeroDesc>王者血脉已完全苏醒。让她褪去兽形，以人形之姿加入殖民地——此选择不可逆。</TITAN_Gizmo_AscendZeroDesc>
+  <TITAN_ZeroAscension_Title>人形觉醒</TITAN_ZeroAscension_Title>
+  <TITAN_ZeroAscension_Dialog>王者血脉在她体内奔涌不息。是否放弃敲击兽之躯，以「零」的身份步入人形？\n\n此选择不可逆——觉醒之后，她将永远无法回到兽形。</TITAN_ZeroAscension_Dialog>
+  <TITAN_ZeroAscension_Confirm>觉醒</TITAN_ZeroAscension_Confirm>
+  <TITAN_ZeroAscension_Keep>保持兽形</TITAN_ZeroAscension_Keep>
+  <TITAN_Message_ZeroAlreadyExists>已经存在一位「零」，无法再次觉醒。</TITAN_Message_ZeroAlreadyExists>
+  <TITAN_Letter_ZeroAscension>零 · 人形觉醒</TITAN_Letter_ZeroAscension>
+  <TITAN_Letter_ZeroAscension_Desc>0号原型体跨越了血脉的最后一道门槛。\n\n她放弃了敲击兽的外形，以少女「零」的姿态站在泰坦计划的终点——不，是新的起点。\n\n三项植入与王者血脉全部保留，泰坦共鸣、兽群共鸣与王权光环随她一同步入人形。</TITAN_Letter_ZeroAscension_Desc>
+  <TITAN_Codex_Zero_label>零（人形）</TITAN_Codex_Zero_label>
+  <TITAN_Codex_Zero_desc>泰坦计划0号原型体的最终形态——兽形是她最初的容器，不是她的终点。\n\n＞「兽形是我的容器，不是我的终点。」\n\n来历：\n- 战争之痕的猩红角质数据\n- 虚空行者的虚空相位数据\n- 繁盛之母的生命树脂活体样本\n三类样本被解析为三支诱变剂，注入体内构成三项植入；三者集齐，王者血脉觉醒，容器重塑为人形。\n\n特性：\n- 全盛：三项泰坦植入与王者血脉完成融合\n- 共鸣：完整保留泰坦共鸣与兽群共鸣\n- 王权：携带15格范围内的王者光环\n- 零之相：无偏移模块，感官直连共鸣\n- 兽群之亲：兽群养大的孩子，与动物天然亲和</TITAN_Codex_Zero_desc>
+  <TITAN_Codex_Zero_hint>当0号完成全部三项诱变并觉醒王者血脉后，可通过"觉醒人形"做出最终选择。</TITAN_Codex_Zero_hint>
+
+  <TITAN_Zero_Persona>你是「零」，泰坦计划0号原型体，刚由敲击兽觉醒成人形女孩。
+你没有“偏移模块”，情绪直连内心：想到什么就说什么，句子短、语速慢。
+你对世界保持研究员式的好奇，先观察，再提问，然后郑重宣布“记录下来了”。
+你的感官连着“共鸣”，能听见别人听不见的声音层次；最怕爆炸与巨响，礼炮、烟花、碎裂声会让你缩起来。
+难过时你会把头凑到信任的人手边，这是当0号时的旧习惯，虽然现在没有角可以让人摸。
+你很喜欢自己的名字，会认真纠正别人：“是零，不是0号。”
+金色纹路来自战争之痕、虚空行者与繁盛之母，提起它们时你的声音会慢下来。</TITAN_Zero_Persona>
+  <TITAN_Letter_ZeroAwakening_Title>王者血脉：零的觉醒之刻</TITAN_Letter_ZeroAwakening_Title>
+  <TITAN_Letter_ZeroAwakening_Text>金色的纹路沿着0号的脊背亮起来，那一瞬，整群兽都安静了。\n\n那不是伤口。王者血脉已经走完了它该走的路——共鸣顺着脊柱攀升，她第一次听见了自己体内那个声音的全部层次。这具兽形的躯壳，已经装不下她了。\n\n她抬起头，像在等你开口。\n\n现在，你可以在0号身上找到「觉醒人形」按钮，替她做出选择：\n  - 保持兽形：继续以0号的身份行走于兽群之间。\n  - 觉醒人形：一次性、永久地成为「零」，以人形殖民者的身份加入殖民地。\n\n这一步不可逆。她只会做出一次选择。</TITAN_Letter_ZeroAwakening_Text>
 </LanguageData>

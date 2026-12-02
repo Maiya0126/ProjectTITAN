@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- 「零」的渲染树：整图三向贴图，单个节点，不使用原版人形的身体/头部/头发/服装分层。
+	     贴图内容已按美术三视图的绝对坐标绘制，因此节点不加任何偏移。 -->
+	<PawnRenderTreeDef>
+		<defName>TITAN_ZeroTree</defName>
+		<root Class="PawnRenderNodeProperties_Parent">
+			<debugLabel>ZeroRoot</debugLabel>
+			<tagDef>Root</tagDef>
+			<children>
+				<li>
+					<debugLabel>ZeroFullBody</debugLabel>
+					<texPath>Things/Pawn/TITAN_ZeroRace/TITAN_ZeroRace</texPath>
+					<shaderTypeDef>Cutout</shaderTypeDef>
+					<baseLayer>0</baseLayer>
+					<overrideMeshSize>(1.5, 1.5)</overrideMeshSize>
+				</li>
+			</children>
+		</root>
+	</PawnRenderTreeDef>
+
+</Defs>

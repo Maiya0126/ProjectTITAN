@@ -30,6 +30,7 @@ namespace ProjectTITAN
     }
 
     [HarmonyPatch(typeof(Pawn), "GetGizmos")]
+    [StaticConstructorOnStartup]
     public static class Patch_TitanGizmos
     {
         private static Texture2D cachedIcon;

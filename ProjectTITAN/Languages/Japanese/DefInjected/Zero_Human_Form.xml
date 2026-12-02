@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <TITAN_ZeroRace.label>零（人形）</TITAN_ZeroRace.label>
+  <TITAN_Zero.label>レイ</TITAN_Zero.label>
+
+  <TITAN_Zero_Childhood.title>人工の器</TITAN_Zero_Childhood.title>
+  <TITAN_Zero_Childhood.titleShort>器</TITAN_Zero_Childhood.titleShort>
+  <TITAN_Zero_Childhood.description>[PAWN_nameDef]は計画TITANの培養槽の中で「0号」というコードで目を覚ました。世界にはガラスの壁と培養液、そして計器の刻む音しかない。研究者たちは[PAWN_possessive]呼吸のひとつひとつを記録し、[PAWN_objective]を「0号」と呼んだ。どんな名前が欲しいのかと訊いた者は誰もいなかった。[PAWN_pronoun]は静かに観察することを覚え、聞いた言葉をひとつずつ心に書き留めていった。</TITAN_Zero_Childhood.description>
+
+  <TITAN_Zero_Adulthood.title>計画TITAN 0号試作体</TITAN_Zero_Adulthood.title>
+  <TITAN_Zero_Adulthood.titleShort>0号</TITAN_Zero_Adulthood.titleShort>
+  <TITAN_Zero_Adulthood.description>[PAWN_nameDef]は計画TITAN最初の造物であり、「偏移モジュール」を持たない唯一の試作体――感情はほとんど原初の信号に直結している。長い実験と休眠、そして待機の果てに、[PAWN_pronoun]はついに自分の名で立った。零――それは始まりであり、すべてでもある。</TITAN_Zero_Adulthood.description>
+
+  <TITAN_ZeroAspect.label>零の相</TITAN_ZeroAspect.label>
+  <TITAN_ZeroAspect.description>{PAWN_nameDef}は計画TITANで唯一「偏移モジュール」を持たずに生まれた存在です。感情は緩衝なく心に届くため、思ったことをそのまま口にします。そして感覚は「共鳴」につながり、他の人には聞こえない音の層が聞こえます。世界には研究者のような真剣な好奇心を持ち、いつも穏やかで人懐こいままです。</TITAN_ZeroAspect.description>
+
+  <TITAN_Zero_Gold.label>零の金</TITAN_Zero_Gold.label>
+
+  <TITAN_ZeroBeastkin.label>群れの親</TITAN_ZeroBeastkin.label>
+  <TITAN_ZeroBeastkin.description>{PAWN_nameDef}の血にはスリンボーのものが滲んでいる——{PAWN_pronoun}は物心つく前に群れに受け入れられ、動物が近づく前からその気持ちを理解できる。調教と馴致は誰よりも順調で、動物たちも{PAWN_objective}のそばで静かになる。</TITAN_ZeroBeastkin.description>
+  <TITAN_ZeroVessel.label>孕まぬ躯</TITAN_ZeroVessel.label>
+  <TITAN_ZeroVessel.description>計画TITANが造った身体は、何かを続かせるために造られたものではありません。\n\n【特性】レイは恋をし、人と親しくなることはできますが、この器が新しい命を宿すことはありません。繁殖力は常にゼロです。</TITAN_ZeroVessel.description>
+
+</LanguageData>

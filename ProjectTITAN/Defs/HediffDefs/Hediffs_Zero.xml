@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- 零：泰坦造物的躯壳不孕育生命。可恋爱、可亲密，但繁殖力恒为零。
+	     做法参考 BookIsGold 书灵的「书灵本源」Hediff（statFactors Fertility 0）。 -->
+	<HediffDef>
+		<defName>TITAN_ZeroVessel</defName>
+		<label>无孕之躯</label>
+		<description>泰坦计划造出的身体不是为延续而造的。\n\n【特性】零可以恋爱，也可以与人亲密，但这具躯壳不会孕育新的生命，繁殖力恒为零。</description>
+		<hediffClass>ProjectTITAN.Hediff_ZeroVessel</hediffClass>
+		<everCurableByItem>false</everCurableByItem>
+		<defaultLabelColor>(0.98, 0.96, 0.94)</defaultLabelColor>
+		<isBad>false</isBad>
+		<initialSeverity>0.1</initialSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<statFactors>
+					<Fertility MayRequire="Ludeon.RimWorld.Biotech">0</Fertility>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+
+</Defs>

@@ -21,12 +21,40 @@ namespace ProjectTITAN
 
         public GameComponent_ThrumboHerdTracker(Game game) { }
 
+        private bool zeroMigrated;
+
         public override void ExposeData()
         {
             base.ExposeData();
             Scribe_Values.Look(ref currentTier, "currentTier", 0);
             Scribe_Values.Look(ref lastThrumboCount, "lastThrumboCount", -1);
             Scribe_Values.Look(ref needsReapply, "needsReapply", true);
+            Scribe_Values.Look(ref zeroMigrated, "zeroMigrated", false);
+        }
+
+        // 老存档迁移：早期觉醒的「零」缺少无孕之躯与新版人格权重，读档时一次补齐
+        public override void FinalizeInit()
+        {
+            base.FinalizeInit();
+            if (zeroMigrated) return;
+            zeroMigrated = true;
+            MigrateExistingZeros();
+        }
+
+        private void MigrateExistingZeros()
+        {
+            HediffDef vessel = DefDatabase<HediffDef>.GetNamedSilentFail("TITAN_ZeroVessel");
+            IEnumerable<Pawn> zeros = Find.Maps
+                .SelectMany(m => m.mapPawns.AllPawnsSpawned)
+                .Concat(Find.World?.worldPawns?.AllPawnsAlive ?? Enumerable.Empty<Pawn>())
+                .Where(p => p.kindDef?.defName == "TITAN_Zero");
+
+            foreach (Pawn zero in zeros)
+            {
+                if (vessel != null && !zero.health.hediffSet.HasHediff(vessel))
+                    zero.health.AddHediff(vessel);
+                Patch_TitanZeroAscension.WriteRimTalkPersona(zero);
+            }
         }
 
         public void TickHerd()
@@ -70,8 +98,8 @@ namespace ProjectTITAN
         private int CountColonyThrumbos()
         {
             return Find.Maps
-                .SelectMany(m => m.mapPawns.SpawnedColonyAnimals)
-                .Count(p => TitanImplantUtils.IsThrumboKind(p));
+                .SelectMany(m => TitanImplantUtils.ColonyThrumboKindPawns(m))
+                .Count();
         }
 
         private void ApplyTierChange(int oldTier, int newTier)
@@ -98,7 +126,7 @@ namespace ProjectTITAN
                 ThoughtDef thoughtDef = DefDatabase<ThoughtDef>.GetNamedSilentFail(TierThoughts[i]);
                 if (buffDef != null)
                 {
-                    foreach (var pawn in Find.Maps.SelectMany(m => m.mapPawns.SpawnedColonyAnimals).Where(p => TitanImplantUtils.IsThrumboKind(p)))
+                    foreach (var pawn in Find.Maps.SelectMany(m => TitanImplantUtils.ColonyThrumboKindPawns(m)))
                         RemoveHediff(pawn, buffDef);
                 }
                 if (thoughtDef != null)
@@ -119,7 +147,7 @@ namespace ProjectTITAN
 
             if (buffDef != null)
             {
-                foreach (var pawn in Find.Maps.SelectMany(m => m.mapPawns.SpawnedColonyAnimals).Where(p => TitanImplantUtils.IsThrumboKind(p)))
+                foreach (var pawn in Find.Maps.SelectMany(m => TitanImplantUtils.ColonyThrumboKindPawns(m)))
                     pawn.health.GetOrAddHediff(buffDef).Severity = 1.0f;
             }
             if (thoughtDef != null)
@@ -160,7 +188,7 @@ namespace ProjectTITAN
             HediffDef buffDef = DefDatabase<HediffDef>.GetNamedSilentFail(TierHediffs[idx]);
             if (buffDef != null)
             {
-                foreach (var pawn in Find.Maps.SelectMany(m => m.mapPawns.SpawnedColonyAnimals).Where(p => TitanImplantUtils.IsThrumboKind(p)))
+                foreach (var pawn in Find.Maps.SelectMany(m => TitanImplantUtils.ColonyThrumboKindPawns(m)))
                 {
                     if (!pawn.health.hediffSet.HasHediff(buffDef))
                         pawn.health.GetOrAddHediff(buffDef).Severity = 1.0f;

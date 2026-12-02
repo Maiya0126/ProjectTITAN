@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<BackstoryDef>
+		<defName>TITAN_Zero_Childhood</defName>
+		<identifier>TITAN_ZeroChild</identifier>
+		<slot>Childhood</slot>
+		<title>人造容器</title>
+		<titleShort>容器</titleShort>
+		<description>[PAWN_nameDef]在泰坦计划的培养槽里以“0号”的代号醒来，随后被放进兽群里养大。世界只有玻璃壁、营养液、仪器滴答声，以及敲击兽们低沉的呼吸；研究员们记录[PAWN_possessive]每一次呼吸，没有人问过[PAWN_pronoun]想要什么名字。[PAWN_pronoun]学会安静地观察，把听来的话一句一句记在心里——也在兽群里学会了另一种语言：不必开口就能听懂谁在害怕。</description>
+		<skillGains>
+			<Intellectual>6</Intellectual>
+			<Crafting>2</Crafting>
+		</skillGains>
+		<shuffleable>False</shuffleable>
+	</BackstoryDef>
+
+	<BackstoryDef>
+		<defName>TITAN_Zero_Adulthood</defName>
+		<identifier>TITAN_ZeroAdult</identifier>
+		<slot>Adulthood</slot>
+		<title>泰坦计划0号原型体</title>
+		<titleShort>0号</titleShort>
+		<description>[PAWN_nameDef]是泰坦计划最初的造物，唯一没有“偏移模块”的原型体——情绪几乎直连原始信号。三头神话般的存在相继踏进这片土地：带来猩红角质数据的战争之痕、留下虚空相位数据的虚空行者、以及最温柔的繁盛之母。它们的掉落物被解析成三支诱变剂，注入[PAWN_possessive]体内；集齐的那一刻，王者血脉在骨头上亮起金色纹路。在漫长的实验、休眠与等待之后，[PAWN_pronoun]终于以自己的名字站立：零，既是起点，也是全部。</description>
+		<skillGains>
+			<Intellectual>8</Intellectual>
+			<Melee>6</Melee>
+			<Medicine>6</Medicine>
+		</skillGains>
+		<shuffleable>False</shuffleable>
+	</BackstoryDef>
+
+</Defs>

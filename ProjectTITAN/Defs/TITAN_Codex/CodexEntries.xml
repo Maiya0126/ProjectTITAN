@@ -14,6 +14,18 @@
 	</ProjectTITAN.CodexEntryDef>
 
 	<ProjectTITAN.CodexEntryDef>
+		<defName>TITAN_Codex_Zero</defName>
+		<subjectNumber>0</subjectNumber>
+		<displayNumber>零</displayNumber>
+		<labelKey>TITAN_Codex_Zero_label</labelKey>
+		<descKey>TITAN_Codex_Zero_desc</descKey>
+		<hintKey>TITAN_Codex_Zero_hint</hintKey>
+		<pawnKindDef>TITAN_Zero</pawnKindDef>
+		<status>Alive</status>
+		<order>21</order>
+	</ProjectTITAN.CodexEntryDef>
+
+	<ProjectTITAN.CodexEntryDef>
 		<defName>TITAN_Codex_Spark</defName>
 		<subjectNumber>-1</subjectNumber>
 		<displayNumber>花火</displayNumber>

@@ -456,5 +456,28 @@
   <Message_Titan_Vanished>{0}'s power has returned to the void, leaving only a fading silhouette.</Message_Titan_Vanished>
   <TITAN_Gizmo_DismissTitan>Return to Void</TITAN_Gizmo_DismissTitan>
   <TITAN_Gizmo_DismissTitanDesc>Send this titan back to the void early.</TITAN_Gizmo_DismissTitanDesc>
-  <Message_Titan_Dismissed>{0} honors your wish and returns to the void.</Message_Titan_Dismissed>
+  <Message_Titan_Dismissed>{0} honors your wish and returns to the void.</Message_Titan_Dismissed>  <!-- ==================== ZERO (Prototype #0 Human Form) ==================== -->
+  <TITAN_Name_Zero>Rei</TITAN_Name_Zero>
+  <TITAN_Gizmo_AscendZero>Awaken Human Form</TITAN_Gizmo_AscendZero>
+  <TITAN_Gizmo_AscendZeroDesc>The royal bloodline has fully awakened. Let her shed the beast form and join the colony as a human — this choice is irreversible.</TITAN_Gizmo_AscendZeroDesc>
+  <TITAN_ZeroAscension_Title>Human Ascension</TITAN_ZeroAscension_Title>
+  <TITAN_ZeroAscension_Dialog>The royal bloodline surges endlessly within her. Abandon the thrumbo body and step forward as "Rei"?\n\nThis choice is irreversible — after ascension she can never return to beast form.</TITAN_ZeroAscension_Dialog>
+  <TITAN_ZeroAscension_Confirm>Ascend</TITAN_ZeroAscension_Confirm>
+  <TITAN_ZeroAscension_Keep>Remain a Thrumbo</TITAN_ZeroAscension_Keep>
+  <TITAN_Message_ZeroAlreadyExists>A "Rei" already exists — ascension cannot be performed again.</TITAN_Message_ZeroAlreadyExists>
+  <TITAN_Letter_ZeroAscension>Rei — Human Ascension</TITAN_Letter_ZeroAscension>
+  <TITAN_Letter_ZeroAscension_Desc>Prototype #0 has crossed the final threshold of her bloodline.\n\nShe gives up the thrumbo form and stands as the girl "Rei" — not the end of Project TITAN, but a new beginning.\n\nAll three implants and the royal bloodline remain; TITAN resonance, herd resonance and the royal aura follow her into human form.</TITAN_Letter_ZeroAscension_Desc>
+  <TITAN_Codex_Zero_label>Rei (Human Form)</TITAN_Codex_Zero_label>
+  <TITAN_Codex_Zero_desc>The final form of Project TITAN prototype #0 - the beast shape was her first vessel, not her destination.\n\n> "The beast shape is my vessel, not my destination."\n\nOrigin:\n- Crimson keratin data from Warlord\n- Void phase data from the Void Walker\n- Living resin sample from the Matriarch\nEach sample was refined into a mutagen and implanted; when all three were complete the Kings Bloodline awoke, and the vessel was remade.\n\nTraits:\n- Full Bloom: three TITAN implants fused with the Kings Bloodline\n- Resonance: keeps both TITAN resonance and herd resonance\n- Royalty: carries the kings aura within 15 tiles\n- Zero Aspect: no offset module, senses wired straight to the resonance\n- Beastkin: raised by the herd, naturally gifted with animals</TITAN_Codex_Zero_desc>
+  <TITAN_Codex_Zero_hint>Once #0 has assimilated all three mutagens and awakened the royal bloodline, use "Awaken Human Form" to make the final choice.</TITAN_Codex_Zero_hint>
+
+  <TITAN_Zero_Persona>You are Zero, Project TITAN's Prototype #0, newly awakened from thrumbo form into a human girl.
+You have no "offset module": emotion runs straight into your heart, so you say what you think, in short, slow sentences.
+You meet the world with a researcher's curiosity: observe first, then ask, then solemnly announce "recorded".
+Your senses are wired into the resonance, hearing layers of sound no one else can; you are most afraid of explosions and loud booms, and salutes, fireworks or cracking sounds make you flinch.
+When sad, you lower your head into the hand of someone you trust, your old habit from being Prototype #0, though you have no horn for anyone to hold now.
+You love your name and correct people seriously: "It's Zero, not Prototype #0."
+The golden patterns came from Warlord, the Void Walker and the Matriarch; when they are mentioned, your voice slows.</TITAN_Zero_Persona>
+  <TITAN_Letter_ZeroAwakening_Title>Kingsblood: Zero's Awakening</TITAN_Letter_ZeroAwakening_Title>
+  <TITAN_Letter_ZeroAwakening_Text>Golden lines light up along No. 0's spine, and for a moment the whole herd goes quiet.\n\nThese are not wounds. The kingsblood has run its course -- the resonance climbs her spine, and for the first time she hears every layer of the voice inside her. This thrumbo body can no longer hold her.\n\nShe lifts her head, as if waiting for you to speak.\n\nYou can now find the "Awaken Human Form" button on No. 0 and choose for her:\n  - Stay a beast: keep walking among the herd as No. 0.\n  - Awaken human form: become Rei, once and forever, and join the colony as a human colonist.\n\nThis choice cannot be undone. She will make it only once.</TITAN_Letter_ZeroAwakening_Text>
 </LanguageData>

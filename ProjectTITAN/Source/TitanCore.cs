@@ -73,7 +73,7 @@ namespace ProjectTITAN
             int count = 0;
             foreach (Map map in Find.Maps)
             {
-                foreach (Pawn p in map.mapPawns.SpawnedColonyAnimals)
+                foreach (Pawn p in TitanImplantUtils.ColonyThrumboKindPawns(map))
                 {
                     if (TitanImplantUtils.CountsTowardResonance(p))
                         count++;
@@ -285,6 +285,17 @@ namespace ProjectTITAN
             return cachedIcon;
         }
 
+        // 王权印记专用金色徽记（找不到贴图时回退到共鸣图标）
+        private Texture2D royalIcon;
+        private Texture2D GetRoyalIcon()
+        {
+            if (royalIcon == null)
+            {
+                royalIcon = ContentFinder<Texture2D>.Get("UI/Icons/TITAN_RoyalMark", false) ?? GetIcon();
+            }
+            return royalIcon;
+        }
+
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
         {
             if (this.parent.Faction != Faction.OfPlayer) yield break;
@@ -311,7 +322,7 @@ namespace ProjectTITAN
                 {
                     defaultLabel = "TITAN_Ability_RoyalMark".Translate(),
                     defaultDesc = "TITAN_Ability_RoyalMarkDesc".Translate(),
-                    icon = GetIcon(),
+                    icon = GetRoyalIcon(),
                     targetingParams = new TargetingParameters { canTargetPawns = true, validator = (TargetInfo x) => x.Thing is Pawn },
                     action = (LocalTargetInfo target) => ApplyRoyalMark(target.Pawn)
                 };
@@ -646,7 +657,7 @@ namespace ProjectTITAN
             if (kindDef == "TITAN_Spark" || kindDef == "TITAN_Warlord"
              || kindDef == "TITAN_VoidWalker" || kindDef == "TITAN_Matriarch"
              || kindDef == "TITAN_Hunter") return false;
-            if (kindDef == "TITAN_ThrumboPrototype" || kindDef.StartsWith("TITAN_No")) return true;
+            if (kindDef == "TITAN_ThrumboPrototype" || kindDef == "TITAN_Zero" || kindDef.StartsWith("TITAN_No")) return true;
             if (kindDef == "Thrumbo") return true;
             if (kindDef.StartsWith("NT_") || kindDef == "AlphaThrumbo") return true;
             return false;
@@ -656,11 +667,24 @@ namespace ProjectTITAN
         {
             string kindDef = p.kindDef?.defName;
             if (string.IsNullOrEmpty(kindDef)) return false;
-            if (kindDef == "Thrumbo" || kindDef == "TITAN_ThrumboPrototype" || kindDef == "TITAN_Spark") return true;
+            if (kindDef == "Thrumbo" || kindDef == "TITAN_ThrumboPrototype" || kindDef == "TITAN_Zero" || kindDef == "TITAN_Spark") return true;
             if (kindDef == "TITAN_Warlord" || kindDef == "TITAN_VoidWalker" || kindDef == "TITAN_Matriarch") return true;
             if (kindDef.StartsWith("TITAN_No")) return true;
             if (kindDef.StartsWith("NT_") || kindDef == "AlphaThrumbo") return true;
             return false;
+        }
+
+        // 殖民地内的“敲击兽族类”成员：动物栏 + 人形的零（殖民者栏）
+        public static IEnumerable<Pawn> ColonyThrumboKindPawns(Map map)
+        {
+            foreach (Pawn p in map.mapPawns.SpawnedColonyAnimals)
+            {
+                if (IsThrumboKind(p)) yield return p;
+            }
+            foreach (Pawn p in map.mapPawns.FreeColonistsSpawned)
+            {
+                if (IsThrumboKind(p)) yield return p;
+            }
         }
     }
 

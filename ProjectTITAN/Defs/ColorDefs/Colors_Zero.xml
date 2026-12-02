@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- 「零」的喜欢颜色：金色（对应她银白发梢的金橙渐变与金琥珀瞳色） -->
+	<ColorDef>
+		<defName>TITAN_Zero_Gold</defName>
+		<label>零金</label>
+		<color>(255, 205, 60)</color>
+		<colorType>Misc</colorType>
+		<displayOrder>500</displayOrder>
+		<randomlyPickable>false</randomlyPickable>
+	</ColorDef>
+
+</Defs>

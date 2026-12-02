@@ -28,6 +28,11 @@ namespace ProjectTITAN
             {
                 if (pawn.kindDef?.defName == "TITAN_ThrumboPrototype") return true;
             }
+            // 0号觉醒为人形「零」后兽形已消失，图鉴仍需常驻可见
+            foreach (var pawn in Find.CurrentMap.mapPawns.FreeColonistsSpawned)
+            {
+                if (pawn.kindDef?.defName == "TITAN_Zero") return true;
+            }
             return false;
         }
     }

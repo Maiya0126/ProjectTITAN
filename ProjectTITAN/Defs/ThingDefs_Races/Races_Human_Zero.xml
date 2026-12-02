@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- 零（0号人形形态）：继承原版 Human 的身体与机制，
+	     渲染改用整图三向贴图的独立渲染树 TITAN_ZeroTree，
+	     通过 CompProperties_TitanAbility 继承全套共鸣能力 -->
+	<ThingDef ParentName="Human">
+		<defName>TITAN_ZeroRace</defName>
+		<label>零</label>
+		<description>泰坦计划0号原型体的人形姿态。</description>
+		<race>
+			<renderTree>TITAN_ZeroTree</renderTree>
+		</race>
+		<statBases>
+			<MarketValue>3000</MarketValue>
+			<MoveSpeed>6.0</MoveSpeed>
+			<ComfyTemperatureMin>-60</ComfyTemperatureMin>
+			<ComfyTemperatureMax>60</ComfyTemperatureMax>
+			<MeleeDodgeChance>0.2</MeleeDodgeChance>
+		</statBases>
+		<comps>
+			<li>
+				<compClass>CompAttachBase</compClass>
+			</li>
+			<li Class="ProjectTITAN.CompProperties_TitanAbility">
+				<cooldownDays>0.04</cooldownDays>
+				<healAmount>20</healAmount>
+				<range>40</range>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>TITAN_Zero</defName>
+		<label>零</label>
+		<race>TITAN_ZeroRace</race>
+		<combatPower>300</combatPower>
+		<apparelMoney>0</apparelMoney>
+		<weaponMoney>0</weaponMoney>
+		<favoriteColor>TITAN_Zero_Gold</favoriteColor>
+		<initialResistanceRange>0~0</initialResistanceRange>
+	</PawnKindDef>
+
+</Defs>
