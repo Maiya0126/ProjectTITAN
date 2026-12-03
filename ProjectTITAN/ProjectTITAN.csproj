@@ -17,7 +17,7 @@
     <DebugSymbols>true</DebugSymbols>
     <DebugType>full</DebugType>
     <Optimize>false</Optimize>
-    <OutputPath>Assemblies\</OutputPath>
+    <OutputPath>1.7\Assemblies\</OutputPath>
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
@@ -25,7 +25,7 @@
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <DebugType>pdbonly</DebugType>
     <Optimize>true</Optimize>
-    <OutputPath>bin\Release\</OutputPath>
+    <OutputPath>1.7\Assemblies\</OutputPath>
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
@@ -76,7 +76,10 @@
     <Compile Include="Source\Patch_TitanPawnInfo.cs" />
     <Compile Include="Source\Patch_TitanZeroRender.cs" />
     <Compile Include="Source\HediffComp_ZeroAwakeningNotify.cs" />
+    <Compile Include="Source\HediffComp_ZeroAbility.cs" />
+    <Compile Include="Source\Command_ZeroCharge.cs" />
     <Compile Include="Source\Hediff_ZeroVessel.cs" />
+    <Compile Include="Source\Hediff_ResonanceShell.cs" />
     <Compile Include="Source\TitanCore.cs" />
     <Compile Include="Source\TitanPawnGuard.cs" />
     <Compile Include="Source\TITAN_ZeroAscension.cs" />
@@ -88,108 +91,116 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="About\About.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_Dragonblood.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_PrototypeHibernation.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_SparkReboot.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_TitanAbility.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_TitanAuras.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_TitanBond.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_TitanImplants.xml" />
-    <Content Include="Defs\IncidentDefs\Incidents_TheLegends.xml" />
-    <Content Include="Defs\IncidentDefs\Incidents_TitanHunters.xml" />
-    <Content Include="Defs\Recipes_TitanKibble.xml" />
-    <Content Include="Defs\ResearchProjectDefs\Research_Titan.xml" />
-    <Content Include="Defs\ThingDefs_Items\Items_TitanArtifacts.xml" />
-    <Content Include="Defs\ThingDefs_Items\Items_TitanImplants.xml" />
-    <Content Include="Defs\ThingDefs_Races\Items_GrowthPaste.xml" />
-    <Content Include="Defs\ThingDefs_Races\Items_Incense.xml" />
-    <Content Include="Defs\ThingDefs_Plants\Plants_TitanTuber.xml" />
-    <Content Include="Defs\ThingDefs_Races\Items_MutatedGland.xml" />
-    <Content Include="Defs\ThingDefs_Races\Items_PrototypeScale.xml" />
-    <Content Include="Defs\ThingDefs_Races\Races_Animal_Hunter.xml" />
-    <Content Include="Defs\ThingDefs_Races\Races_Animal_Spark.xml" />
-    <Content Include="Defs\ThingDefs_Races\Races_Animal_ThrumboPrototype.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_HerdAchievement.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_ExperimentBonds.xml" />
-    <Content Include="Defs\HediffDefs\Hediffs_ExperimentSpecial.xml" />
-    <Content Include="Defs\IncidentDefs\Incidents_ExperimentSubjects.xml" />
-    <Content Include="Defs\MainButtonDef\TITAN_CodexButton.xml" />
-    <Content Include="Defs\ThingDefs_Items\Items_ExperimentHorns.xml" />
-    <Content Include="Defs\TITAN_Codex\CodexEntries.xml" />
-    <Content Include="Defs\ThingDefs_Races\Races_ExperimentSubjects_A.xml" />
-    <Content Include="Defs\ThingDefs_Races\Races_ExperimentSubjects_B.xml" />
-    <Content Include="Defs\ThingDefs_Races\Races_TheLegends.xml" />
-    <Content Include="Textures\Things\Animal\TITAN_Matriarch_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_Matriarch_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_Matriarch_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_Prototype_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_Prototype_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_Prototype_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_VoidWalker_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_VoidWalker_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_VoidWalker_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_VoidWalker_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No7_AcidThrumbo_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No7_AcidThrumbo_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No7_AcidThrumbo_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No13_SwampThrumbo_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No13_SwampThrumbo_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No13_SwampThrumbo_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No26_ToyThrumbo_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No26_ToyThrumbo_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No26_ToyThrumbo_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No42_AuroraThrumbo_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No42_AuroraThrumbo_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No42_AuroraThrumbo_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No45_FireThrumbo_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No45_FireThrumbo_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No45_FireThrumbo_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No50_DesertThrumbo_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No50_DesertThrumbo_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No50_DesertThrumbo_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No64_PrairieThrumbo_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No64_PrairieThrumbo_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No64_PrairieThrumbo_south.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No88_JungleThrumbo_east.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No88_JungleThrumbo_north.png" />
-    <Content Include="Textures\Things\Animal\TITAN_No88_JungleThrumbo_south.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_LifeResin.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_VoidDust.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_CrimsonKeratin.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_HunterGland.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_PrototypeScale.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_Tuber.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_Incense.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_No7_Horn.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_No13_Horn.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_No26_Horn.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_No42_Horn.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_No45_Horn.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_No50_Horn.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_No64_Dome.png" />
-    <Content Include="Textures\Things\Item\Resource\TITAN_No88_Horn.png" />
-    <Content Include="Textures\Things\Plant\TITAN_Tree.png" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_Dragonblood.xml" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_PrototypeHibernation.xml" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_SparkReboot.xml" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_TitanAbility.xml" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_TitanAuras.xml" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_TitanBond.xml" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_TitanImplants.xml" />
+    <Content Include="Common\Defs\IncidentDefs\Incidents_TheLegends.xml" />
+    <Content Include="Common\Defs\IncidentDefs\Incidents_TitanHunters.xml" />
+    <Content Include="Common\Defs\Recipes_TitanKibble.xml" />
+    <Content Include="Common\Defs\ResearchProjectDefs\Research_Titan.xml" />
+    <Content Include="Common\Defs\ThingDefs_Items\Items_TitanArtifacts.xml" />
+    <Content Include="Common\Defs\ThingDefs_Items\Items_TitanImplants.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Items_GrowthPaste.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Items_Incense.xml" />
+    <Content Include="Common\Defs\ThingDefs_Plants\Plants_TitanTuber.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Items_MutatedGland.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Items_PrototypeScale.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Races_Animal_Hunter.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Races_Animal_Spark.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Races_Animal_ThrumboPrototype.xml" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_HerdAchievement.xml" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_ExperimentBonds.xml" />
+    <Content Include="Common\Defs\HediffDefs\Hediffs_ExperimentSpecial.xml" />
+    <Content Include="Common\Defs\IncidentDefs\Incidents_ExperimentSubjects.xml" />
+    <Content Include="Common\Defs\MainButtonDef\TITAN_CodexButton.xml" />
+    <Content Include="Common\Defs\ThingDefs_Items\Items_ExperimentHorns.xml" />
+    <Content Include="Common\Defs\TITAN_Codex\CodexEntries.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Races_ExperimentSubjects_A.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Races_ExperimentSubjects_B.xml" />
+    <Content Include="Common\Defs\ThingDefs_Races\Races_TheLegends.xml" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_Matriarch_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_Matriarch_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_Matriarch_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_Prototype_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_Prototype_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_Prototype_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_VoidWalker_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_VoidWalker_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_VoidWalker_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_VoidWalker_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No7_AcidThrumbo_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No7_AcidThrumbo_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No7_AcidThrumbo_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No13_SwampThrumbo_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No13_SwampThrumbo_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No13_SwampThrumbo_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No26_ToyThrumbo_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No26_ToyThrumbo_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No26_ToyThrumbo_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No42_AuroraThrumbo_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No42_AuroraThrumbo_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No42_AuroraThrumbo_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No45_FireThrumbo_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No45_FireThrumbo_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No45_FireThrumbo_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No50_DesertThrumbo_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No50_DesertThrumbo_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No50_DesertThrumbo_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No64_PrairieThrumbo_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No64_PrairieThrumbo_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No64_PrairieThrumbo_south.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No88_JungleThrumbo_east.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No88_JungleThrumbo_north.png" />
+    <Content Include="Common\Textures\Things\Animal\TITAN_No88_JungleThrumbo_south.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_LifeResin.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_VoidDust.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_CrimsonKeratin.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_HunterGland.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_PrototypeScale.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_Tuber.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_Incense.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_No7_Horn.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_No13_Horn.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_No26_Horn.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_No42_Horn.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_No45_Horn.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_No50_Horn.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_No64_Dome.png" />
+    <Content Include="Common\Textures\Things\Item\Resource\TITAN_No88_Horn.png" />
+    <Content Include="Common\Textures\Things\Plant\TITAN_Tree.png" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Languages\English\Keyed\maiya.projecttitan_EN.xml" />
-    <Content Include="Languages\English\LanguageInfo.xml" />
-    <Content Include="Languages\ChineseSimplified\Keyed\maiya.projecttitan_CN.xml" />
-    <Content Include="Languages\ChineseSimplified\LanguageInfo.xml" />
-    <Content Include="Languages\English\DefInjected\MainButtonDef\TITAN_Codex.xml" />
-    <Content Include="Languages\English\DefInjected\ThingDef\Races_ExperimentSubjects.xml" />
-    <Content Include="Languages\English\DefInjected\ThingDef\Items_ExperimentHorns.xml" />
-    <Content Include="Languages\English\DefInjected\PawnKindDef\Races_ExperimentSubjects.xml" />
-    <Content Include="Languages\English\DefInjected\HediffDef\Hediffs_ExperimentBonds.xml" />
-    <Content Include="Languages\English\DefInjected\HediffDef\Hediffs_ExperimentSpecial.xml" />
-    <Content Include="Languages\ChineseSimplified\DefInjected\MainButtonDef\TITAN_Codex.xml" />
-    <Content Include="Languages\ChineseSimplified\DefInjected\ThingDef\Races_ExperimentSubjects.xml" />
-    <Content Include="Languages\ChineseSimplified\DefInjected\ThingDef\Items_ExperimentHorns.xml" />
-    <Content Include="Languages\ChineseSimplified\DefInjected\PawnKindDef\Races_ExperimentSubjects.xml" />
-    <Content Include="Languages\ChineseSimplified\DefInjected\HediffDef\Hediffs_ExperimentBonds.xml" />
-    <Content Include="Languages\ChineseSimplified\DefInjected\HediffDef\Hediffs_ExperimentSpecial.xml" />
+    <Content Include="Common\Languages\English\Keyed\maiya.projecttitan_EN.xml" />
+    <Content Include="Common\Languages\English\LanguageInfo.xml" />
+    <Content Include="Common\Languages\ChineseSimplified\Keyed\maiya.projecttitan_CN.xml" />
+    <Content Include="Common\Languages\ChineseSimplified\LanguageInfo.xml" />
+    <Content Include="Common\Languages\English\DefInjected\MainButtonDef\TITAN_Codex.xml" />
+    <Content Include="Common\Languages\English\DefInjected\ThingDef\Races_ExperimentSubjects.xml" />
+    <Content Include="Common\Languages\English\DefInjected\ThingDef\Items_ExperimentHorns.xml" />
+    <Content Include="Common\Languages\English\DefInjected\PawnKindDef\Races_ExperimentSubjects.xml" />
+    <Content Include="Common\Languages\English\DefInjected\HediffDef\Hediffs_ExperimentBonds.xml" />
+    <Content Include="Common\Languages\English\DefInjected\HediffDef\Hediffs_ExperimentSpecial.xml" />
+    <Content Include="Common\Languages\ChineseSimplified\DefInjected\MainButtonDef\TITAN_Codex.xml" />
+    <Content Include="Common\Languages\ChineseSimplified\DefInjected\ThingDef\Races_ExperimentSubjects.xml" />
+    <Content Include="Common\Languages\ChineseSimplified\DefInjected\ThingDef\Items_ExperimentHorns.xml" />
+    <Content Include="Common\Languages\ChineseSimplified\DefInjected\PawnKindDef\Races_ExperimentSubjects.xml" />
+    <Content Include="Common\Languages\ChineseSimplified\DefInjected\HediffDef\Hediffs_ExperimentBonds.xml" />
+    <Content Include="Common\Languages\ChineseSimplified\DefInjected\HediffDef\Hediffs_ExperimentSpecial.xml" />
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Patches\" />
+    <Folder Include="Common\Patches\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="ProjectTITAN_1.6.csproj">
+      <Project>{7E2C1A44-9B77-4E3D-9C21-6E5D2A1B0C16}</Project>
+      <Name>ProjectTITAN_1.6</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <Private>false</Private>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>
@@ -207,22 +218,13 @@ REM 直接使用 VS 宏 $(ProjectDir)，不需要 cd 跳来跳去
 REM /MIR: 镜像同步 (会自动删除目标文件夹里多余的旧垃圾)
 echo 正在同步静态资源...
 robocopy "$(ProjectDir)." "%25DestDir%25" /MIR ^
-  /XD .git .vs obj bin Properties Source .idea ^
+  /XD .git .vs obj obj16 bin Properties Source .idea ^
   /XF *.csproj *.sln *.user *.suo PublishedFileId.txt *.cs
 
 REM --- 2. 这里的 Robocopy 返回值处理 (这很重要，否则 VS 会以为出错了) ---
 if %25ERRORLEVEL%25 LEQ 8 set ERRORLEVEL=0
 
-REM --- 3. 关键：手动复制 DLL ---
-REM 如果没有 Assemblies 文件夹，先创建一个
-if not exist "%25DestDir%25\Assemblies" mkdir "%25DestDir%25\Assemblies"
-
-REM 从生成目录 (TargetDir) 把 DLL 拷过去
-echo 正在部署 DLL 核心...
-copy /Y "$(TargetDir)$(TargetName).dll" "%25DestDir%25\Assemblies\"
-copy /Y "$(TargetDir)$(TargetName).pdb" "%25DestDir%25\Assemblies\"
-
-REM --- 4. 结束 ---
+REM --- 3. 结束 ---
 echo [泰坦计划] 部署完成！
 exit 0</PostBuildEvent>
   </PropertyGroup>

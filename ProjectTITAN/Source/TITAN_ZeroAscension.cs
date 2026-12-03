@@ -149,6 +149,7 @@ namespace ProjectTITAN
             GiveTrait(zero, "TITAN_ZeroAspect");
             GiveTrait(zero, "TITAN_ZeroBeastkin");
             GiveTrait(zero, "Kind");
+            GiveTrait(zero, "TITAN_ZeroAppetite");
 
             GenSpawn.Spawn(zero, pos, map, rot);
 

@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- 共鸣护壳：零以共鸣织成的临时相位壳，吸收冲击 -->
+	<HediffDef>
+		<defName>TITAN_Buff_ResonanceShell</defName>
+		<label>共鸣护壳</label>
+		<description>以共鸣织成的临时相位壳，短时间大幅提升防护。</description>
+		<hediffClass>ProjectTITAN.Hediff_ResonanceShell</hediffClass>
+		<defaultLabelColor>(140, 235, 255)</defaultLabelColor>
+		<isBad>false</isBad>
+		<stages>
+			<li>
+				<statOffsets>
+					<ArmorRating_Sharp>0.60</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.60</ArmorRating_Blunt>
+					<MeleeDodgeChance>25</MeleeDodgeChance>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>600</disappearsAfterTicks>
+			</li>
+		</comps>
+	</HediffDef>
+	<!-- 共鸣低语：被零安抚后疼痛减半 -->
+	<HediffDef>
+		<defName>TITAN_Buff_ResonanceWhisper</defName>
+		<label>共鸣低语</label>
+		<description>被零的低语抚过神经，疼痛被共鸣托住，暂时不再那么难熬。</description>
+		<defaultLabelColor>(150, 230, 255)</defaultLabelColor>
+		<isBad>false</isBad>
+		<stages>
+			<li>
+				<painFactor>0.5</painFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>600</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<!-- 王权号令：身边友军短时间受到号令加持 -->
+	<HediffDef>
+		<defName>TITAN_Buff_RoyalDecree</defName>
+		<label>王权号令</label>
+		<description>零的号令在耳边响起，脚步更稳，出手更准。</description>
+		<defaultLabelColor>(255, 215, 100)</defaultLabelColor>
+		<isBad>false</isBad>
+		<stages>
+			<li>
+				<statOffsets>
+					<MoveSpeed>1.5</MoveSpeed>
+					<MeleeHitChance>10</MeleeHitChance>
+					<MeleeDodgeChance>10</MeleeDodgeChance>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>900</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<!-- 共鸣低语带来的心情记忆 -->
+	<ThoughtDef>
+		<defName>TITAN_Thought_ResonanceWhisper</defName>
+		<thoughtClass>Thought_Memory</thoughtClass>
+		<durationDays>0.25</durationDays>
+		<stackLimit>1</stackLimit>
+		<stages>
+			<li>
+				<label>被零的低语安抚</label>
+				<description>她的声音顺着共鸣传过来，脑子里那些吵人的东西安静了一会儿。</description>
+				<baseMoodEffect>8</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+</Defs>

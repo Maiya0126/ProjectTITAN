@@ -44,6 +44,8 @@ namespace ProjectTITAN
         private void MigrateExistingZeros()
         {
             HediffDef vessel = DefDatabase<HediffDef>.GetNamedSilentFail("TITAN_ZeroVessel");
+            TraitDef appetite = DefDatabase<TraitDef>.GetNamedSilentFail("TITAN_ZeroAppetite");
+            HediffDef kings = DefDatabase<HediffDef>.GetNamedSilentFail("TITAN_KingsBloodline");
             IEnumerable<Pawn> zeros = Find.Maps
                 .SelectMany(m => m.mapPawns.AllPawnsSpawned)
                 .Concat(Find.World?.worldPawns?.AllPawnsAlive ?? Enumerable.Empty<Pawn>())
@@ -53,6 +55,27 @@ namespace ProjectTITAN
             {
                 if (vessel != null && !zero.health.hediffSet.HasHediff(vessel))
                     zero.health.AddHediff(vessel);
+                if (appetite != null && zero.story?.traits != null && !zero.story.traits.HasTrait(appetite))
+                    zero.story.traits.GainTrait(new Trait(appetite, 0, false));
+                // 老存档的王者血脉里没有新增的共鸣低语/王权号令 comp，重建一次让技能按钮出现
+                if (kings != null)
+                {
+                    Hediff old = zero.health.hediffSet.GetFirstHediffOfDef(kings);
+                    HediffWithComps oldComps = old as HediffWithComps;
+                    if (oldComps != null && oldComps.comps.FindAll(c => c is HediffComp_ZeroAbility).Count < kings.comps.FindAll(c => c is HediffCompProperties_ZeroAbility).Count)
+                    {
+                        HediffComp_ZeroAbility.SuppressLearnMessage = true;
+                        try
+                        {
+                            zero.health.RemoveHediff(old);
+                            zero.health.AddHediff(kings);
+                        }
+                        finally
+                        {
+                            HediffComp_ZeroAbility.SuppressLearnMessage = false;
+                        }
+                    }
+                }
                 Patch_TitanZeroAscension.WriteRimTalkPersona(zero);
             }
         }
