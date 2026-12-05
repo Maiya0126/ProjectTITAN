@@ -23,5 +23,7 @@
   <TITAN_ZeroAppetite.degreeDatas.0.description>{PAWN_nameDef}の胃袋はスリンボーから受け継いだものだ。人型になっても一度に二、三人分を食べ、誰よりも早く腹が減る。</TITAN_ZeroAppetite.degreeDatas.0.description>
   <TITAN_ZeroVessel.label>孕まぬ躯</TITAN_ZeroVessel.label>
   <TITAN_ZeroVessel.description>計画TITANが造った身体は、何かを続かせるために造られたものではありません。\n\n【特性】レイは恋をし、人と親しくなることはできますが、この器が新しい命を宿すことはありません。繁殖力は常にゼロです。</TITAN_ZeroVessel.description>
+  <TITAN_PrototypeSterile.label>原型体の不妊</TITAN_PrototypeSterile.label>
+  <TITAN_PrototypeSterile.description>0号原型体の身体は、最初から何かを続かせるために設計されたものではありません。\n\nこの制限は原型体だけに適用され、他の実験体には影響しません。</TITAN_PrototypeSterile.description>
 
 </LanguageData>

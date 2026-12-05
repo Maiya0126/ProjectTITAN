@@ -27,6 +27,7 @@
 	<!-- 共鸣低语：被零安抚后疼痛减半 -->
 	<HediffDef>
 		<defName>TITAN_Buff_ResonanceWhisper</defName>
+		<hediffClass>HediffWithComps</hediffClass>
 		<label>共鸣低语</label>
 		<description>被零的低语抚过神经，疼痛被共鸣托住，暂时不再那么难熬。</description>
 		<defaultLabelColor>(150, 230, 255)</defaultLabelColor>
@@ -47,6 +48,7 @@
 	<!-- 王权号令：身边友军短时间受到号令加持 -->
 	<HediffDef>
 		<defName>TITAN_Buff_RoyalDecree</defName>
+		<hediffClass>HediffWithComps</hediffClass>
 		<label>王权号令</label>
 		<description>零的号令在耳边响起，脚步更稳，出手更准。</description>
 		<defaultLabelColor>(255, 215, 100)</defaultLabelColor>

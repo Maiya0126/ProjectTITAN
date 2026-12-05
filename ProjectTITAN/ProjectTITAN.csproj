@@ -75,10 +75,12 @@
     <Compile Include="Source\Patch_SparkImmortality.cs" />
     <Compile Include="Source\Patch_TitanPawnInfo.cs" />
     <Compile Include="Source\Patch_TitanZeroRender.cs" />
+    <Compile Include="Source\Patch_ZeroNudity.cs" />
     <Compile Include="Source\HediffComp_ZeroAwakeningNotify.cs" />
     <Compile Include="Source\HediffComp_ZeroAbility.cs" />
     <Compile Include="Source\Command_ZeroCharge.cs" />
     <Compile Include="Source\Hediff_ZeroVessel.cs" />
+    <Compile Include="Source\Hediff_PrototypeSterile.cs" />
     <Compile Include="Source\Hediff_ResonanceShell.cs" />
     <Compile Include="Source\TitanCore.cs" />
     <Compile Include="Source\TitanPawnGuard.cs" />

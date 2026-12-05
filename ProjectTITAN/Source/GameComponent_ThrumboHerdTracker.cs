@@ -22,6 +22,7 @@ namespace ProjectTITAN
         public GameComponent_ThrumboHerdTracker(Game game) { }
 
         private bool zeroMigrated;
+        private bool prototypeSterilityMigrated;
 
         public override void ExposeData()
         {
@@ -30,12 +31,18 @@ namespace ProjectTITAN
             Scribe_Values.Look(ref lastThrumboCount, "lastThrumboCount", -1);
             Scribe_Values.Look(ref needsReapply, "needsReapply", true);
             Scribe_Values.Look(ref zeroMigrated, "zeroMigrated", false);
+            Scribe_Values.Look(ref prototypeSterilityMigrated, "prototypeSterilityMigrated", false);
         }
 
         // 老存档迁移：早期觉醒的「零」缺少无孕之躯与新版人格权重，读档时一次补齐
         public override void FinalizeInit()
         {
             base.FinalizeInit();
+            if (!prototypeSterilityMigrated)
+            {
+                prototypeSterilityMigrated = true;
+                MigratePrototypeSterility();
+            }
             if (zeroMigrated) return;
             zeroMigrated = true;
             MigrateExistingZeros();
@@ -77,6 +84,20 @@ namespace ProjectTITAN
                     }
                 }
                 Patch_TitanZeroAscension.WriteRimTalkPersona(zero);
+            }
+        }
+
+        // 老存档迁移：给已存在的0号原型体补挂不育状态，其他实验体不动
+        private void MigratePrototypeSterility()
+        {
+            IEnumerable<Pawn> prototypes = Find.Maps
+                .SelectMany(m => m.mapPawns.AllPawnsSpawned)
+                .Concat(Find.World?.worldPawns?.AllPawnsAlive ?? Enumerable.Empty<Pawn>())
+                .Where(p => p.kindDef?.defName == "TITAN_ThrumboPrototype");
+
+            foreach (Pawn prototype in prototypes)
+            {
+                TitanPawnGuard.EnsurePrototypeSterile(prototype);
             }
         }
 

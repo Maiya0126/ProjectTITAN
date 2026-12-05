@@ -18,6 +18,32 @@ namespace ProjectTITAN
         }
     }
 
+    public class HediffCompProperties_ZeroWhisper : HediffCompProperties_ZeroAbility
+    {
+        public HediffCompProperties_ZeroWhisper()
+        {
+            kind = "Whisper";
+            compClass = typeof(HediffComp_ZeroWhisper);
+        }
+    }
+
+    public class HediffComp_ZeroWhisper : HediffComp_ZeroAbility
+    {
+    }
+
+    public class HediffCompProperties_ZeroDecree : HediffCompProperties_ZeroAbility
+    {
+        public HediffCompProperties_ZeroDecree()
+        {
+            kind = "Decree";
+            compClass = typeof(HediffComp_ZeroDecree);
+        }
+    }
+
+    public class HediffComp_ZeroDecree : HediffComp_ZeroAbility
+    {
+    }
+
     public class HediffComp_ZeroAbility : HediffComp
     {
         private int lastUsedTick = -99999;

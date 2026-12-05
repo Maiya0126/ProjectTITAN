@@ -103,12 +103,8 @@
 			<li Class="ProjectTITAN.HediffCompProperties_KingsAura">
 				<radius>15</radius>
 			</li>
-			<li Class="ProjectTITAN.HediffCompProperties_ZeroAbility">
-				<kind>Whisper</kind>
-			</li>
-			<li Class="ProjectTITAN.HediffCompProperties_ZeroAbility">
-				<kind>Decree</kind>
-			</li>
+			<li Class="ProjectTITAN.HediffCompProperties_ZeroWhisper" />
+			<li Class="ProjectTITAN.HediffCompProperties_ZeroDecree" />
 			<li Class="ProjectTITAN.HediffCompProperties_ZeroAwakeningNotify" />
 		</comps>
 	</HediffDef>

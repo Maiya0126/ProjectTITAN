@@ -22,5 +22,7 @@
   <TITAN_ZeroAppetite.degreeDatas.0.description>{PAWN_nameDef}'s stomach came from a thrumbo. Even in human form, {PAWN_pronoun} puts away enough food for two or three people at a meal, and gets hungry faster than anyone else.</TITAN_ZeroAppetite.degreeDatas.0.description>
   <TITAN_ZeroVessel.label>Unfruitful Vessel</TITAN_ZeroVessel.label>
   <TITAN_ZeroVessel.description>The body Project TITAN built was never made to continue anything. \n\n[Traits] Rei can love and be intimate, but this shell will not conceive new life. Her fertility stays at zero.</TITAN_ZeroVessel.description>
+  <TITAN_PrototypeSterile.label>Prototype Sterility</TITAN_PrototypeSterile.label>
+  <TITAN_PrototypeSterile.description>The body of Prototype Zero was never designed to continue anything. \n\nThis restriction applies to the prototype alone and does not affect other experiment subjects.</TITAN_PrototypeSterile.description>
 
 </LanguageData>

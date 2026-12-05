@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- 0号原型体专属：身体被设计为不可孕育。
+	     只挂 TITAN_ThrumboPrototype，其他敲击兽与特殊编号敲击兽不受影响。 -->
+	<HediffDef>
+		<defName>TITAN_PrototypeSterile</defName>
+		<label>原型体绝育</label>
+		<description>0号原型体的身体从一开始就不是为延续而设计的。\n\n这是泰坦计划对原型体单独加的限制，不适用于其他实验体。</description>
+		<hediffClass>ProjectTITAN.Hediff_PrototypeSterile</hediffClass>
+		<everCurableByItem>false</everCurableByItem>
+		<isBad>false</isBad>
+		<initialSeverity>0.1</initialSeverity>
+		<preventsPregnancy>true</preventsPregnancy>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+			</li>
+		</stages>
+	</HediffDef>
+
+</Defs>
