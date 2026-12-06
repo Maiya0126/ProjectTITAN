@@ -58,16 +58,17 @@ namespace ProjectTITAN
         static bool Prefix_GeneratePawn(PawnGenerationRequest request, ref Pawn __result)
         {
             if (IsAllowed) return true;
+
+            // 先确认是不是本模组管辖的TITAN kind，其他请求立即放行，避免误伤普通殖民者与婴儿
+            PawnKindDef kind = request.KindDef;
+            if (kind == null || !GuardedPawnKinds.Contains(kind.defName)) return true;
+
             // 分娩生成新生儿时必须放行，否则42号等可繁殖实验体会在分娩时触发空引用
             if ((request.AllowedDevelopmentalStages & DevelopmentalStage.Newborn) != 0) return true;
-            PawnKindDef kind = request.KindDef;
-            if (kind != null && GuardedPawnKinds.Contains(kind.defName))
-            {
-                Log.Warning($"[Project T.I.T.A.N.] Blocked unauthorized spawn of {kind.defName}. Only mod events can spawn TITAN experiment subjects.");
-                __result = null;
-                return false;
-            }
-            return true;
+
+            Log.Warning($"[Project T.I.T.A.N.] Blocked unauthorized spawn of {kind.defName}. Only mod events can spawn TITAN experiment subjects.");
+            __result = null;
+            return false;
         }
 
         static void Postfix_GeneratePawn(Pawn __result)

@@ -25,5 +25,7 @@
   <TITAN_ZeroVessel.description>計画TITANが造った身体は、何かを続かせるために造られたものではありません。\n\n【特性】レイは恋をし、人と親しくなることはできますが、この器が新しい命を宿すことはありません。繁殖力は常にゼロです。</TITAN_ZeroVessel.description>
   <TITAN_PrototypeSterile.label>原型体の不妊</TITAN_PrototypeSterile.label>
   <TITAN_PrototypeSterile.description>0号原型体の身体は、最初から何かを続かせるために設計されたものではありません。\n\nこの制限は原型体だけに適用され、他の実験体には影響しません。</TITAN_PrototypeSterile.description>
+  <TITAN_ZeroSlumber.label>零の沈眠</TITAN_ZeroSlumber.label>
+  <TITAN_ZeroSlumber.description>零は致命的なダメージを受けても死なず、深い眠りに落ちます。\n\n状態：\n- 沈眠（覚醒不可）\n- 超高速の自己修復\n- ほとんどのダメージを無効化\n- 12時間後に自動覚醒</TITAN_ZeroSlumber.description>
 
 </LanguageData>

@@ -24,5 +24,7 @@
   <TITAN_ZeroVessel.description>The body Project TITAN built was never made to continue anything. \n\n[Traits] Rei can love and be intimate, but this shell will not conceive new life. Her fertility stays at zero.</TITAN_ZeroVessel.description>
   <TITAN_PrototypeSterile.label>Prototype Sterility</TITAN_PrototypeSterile.label>
   <TITAN_PrototypeSterile.description>The body of Prototype Zero was never designed to continue anything. \n\nThis restriction applies to the prototype alone and does not affect other experiment subjects.</TITAN_PrototypeSterile.description>
+  <TITAN_ZeroSlumber.label>Zero's Slumber</TITAN_ZeroSlumber.label>
+  <TITAN_ZeroSlumber.description>Zero does not die from lethal damage. Instead she falls into slumber.\n\nState:\n- Slumber (cannot be woken)\n- Rapid self-repair\n- Immune to most damage\n- Auto-awakening after 12 hours</TITAN_ZeroSlumber.description>
 
 </LanguageData>

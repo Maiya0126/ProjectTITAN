@@ -53,8 +53,15 @@ namespace ProjectTITAN
                 );
 
                 TitanPawnGuard.BeginAllowed();
-                Pawn newPawn = PawnGenerator.GeneratePawn(request);
-                TitanPawnGuard.EndAllowed();
+                Pawn newPawn;
+                try
+                {
+                    newPawn = PawnGenerator.GeneratePawn(request);
+                }
+                finally
+                {
+                    TitanPawnGuard.EndAllowed();
+                }
                 newPawn.Name = new NameTriple("花火", "花火", "Spark");
 
                 GenSpawn.Spawn(newPawn, spawnLoc, map, WipeMode.Vanish);

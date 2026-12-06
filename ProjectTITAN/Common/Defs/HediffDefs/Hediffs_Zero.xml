@@ -22,4 +22,35 @@
 		</stages>
 	</HediffDef>
 
+	<!-- 零：致命伤不会死亡，只会陷入沉眠。沉眠期间意识极低、免疫伤害并高速自愈。 -->
+	<HediffDef>
+		<defName>TITAN_ZeroSlumber</defName>
+		<label>零之沉眠</label>
+		<description>零受到致命伤害时不会死去，而是坠入沉眠。\n\n状态：\n- 沉眠（无法唤醒）\n- 极速自我修复\n- 免疫绝大多数伤害\n- 12小时后自动苏醒</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(255, 205, 60)</defaultLabelColor>
+		<isBad>false</isBad>
+		<initialSeverity>0.1</initialSeverity>
+		<stages>
+			<li>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<setMax>0.01</setMax>
+					</li>
+				</capMods>
+				<naturalHealingFactor>100.0</naturalHealingFactor>
+				<statFactors>
+					<IncomingDamageFactor>0</IncomingDamageFactor>
+				</statFactors>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>30000</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+	</HediffDef>
+
 </Defs>

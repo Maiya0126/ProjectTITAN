@@ -194,6 +194,7 @@
   <Message_Spark_LethalStrikeDetected>花火的核心侦测到致命打击！已启动紧急重组协议。</Message_Spark_LethalStrikeDetected>
   <Message_Spark_CoreDamaged>0号原型体核心受损，强制休眠！</Message_Spark_CoreDamaged>
   <Message_Prototype_HibernationStarted>0号原型体受到致命伤害！自我保护协议已启动强制休眠……</Message_Prototype_HibernationStarted>
+  <Message_Zero_SlumberStarted>零受到致命伤害！王者血脉拒绝死亡，零陷入沉眠……</Message_Zero_SlumberStarted>
   <Message_Warlord_LeftData>战争之痕认可了你，留下了数据。</Message_Warlord_LeftData>
   <Message_Hunter_EntityCollapsed>{0} 实体崩溃回归。</Message_Hunter_EntityCollapsed>
 
@@ -478,6 +479,7 @@
   <TITAN_Codex_Zero_label>零（人形）</TITAN_Codex_Zero_label>
   <TITAN_Codex_Zero_desc>泰坦计划0号原型体的最终形态——兽形是她最初的容器，不是她的终点。\n\n＞「兽形是我的容器，不是我的终点。」\n\n来历：\n- 战争之痕的猩红角质数据\n- 虚空行者的虚空相位数据\n- 繁盛之母的生命树脂活体样本\n三类样本被解析为三支诱变剂，注入体内构成三项植入；三者集齐，王者血脉觉醒，容器重塑为人形。\n\n特性：\n- 全盛：三项泰坦植入与王者血脉完成融合\n- 共鸣：完整保留泰坦共鸣与兽群共鸣\n- 王权：携带15格范围内的王者光环\n- 零之相：无偏移模块，感官直连共鸣\n- 兽群之亲：兽群养大的孩子，与动物天然亲和
 - 巨胃：人形身体也保留了敲击兽的食量，饥饿来得更快
+- 不死：致命伤不会死去，只会陷入沉眠
 
 技能：
 - 冲角突进：低头冲撞前方的敌人（人形 6 格、兽形 12 格）

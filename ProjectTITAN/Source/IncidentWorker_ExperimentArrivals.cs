@@ -72,11 +72,18 @@ namespace ProjectTITAN
             PawnKindDef kind = DefDatabase<PawnKindDef>.GetNamedSilentFail(PawnKindDefName);
             if (kind == null) return null;
             TitanPawnGuard.BeginAllowed();
-            PawnGenerationRequest request = new PawnGenerationRequest(kind, faction,
-                fixedBiologicalAge: fixedAge, fixedChronologicalAge: fixedAge,
-                developmentalStages: DevelopmentalStage.Adult, allowDowned: true);
-            Pawn pawn = PawnGenerator.GeneratePawn(request);
-            TitanPawnGuard.EndAllowed();
+            Pawn pawn;
+            try
+            {
+                PawnGenerationRequest request = new PawnGenerationRequest(kind, faction,
+                    fixedBiologicalAge: fixedAge, fixedChronologicalAge: fixedAge,
+                    developmentalStages: DevelopmentalStage.Adult, allowDowned: true);
+                pawn = PawnGenerator.GeneratePawn(request);
+            }
+            finally
+            {
+                TitanPawnGuard.EndAllowed();
+            }
             pawn.Name = new NameSingle(kind.label);
             GenSpawn.Spawn(pawn, spawnCell, map, Rot4.Random);
             return pawn;

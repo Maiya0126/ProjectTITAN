@@ -56,8 +56,15 @@ namespace ProjectTITAN
             {
                 IntVec3 loc = CellFinder.RandomClosewalkCellNear(spawnCenter, map, 5, null);
                 TitanPawnGuard.BeginAllowed();
-                Pawn hunter = PawnGenerator.GeneratePawn(hunterDef, null);
-                TitanPawnGuard.EndAllowed();
+                Pawn hunter;
+                try
+                {
+                    hunter = PawnGenerator.GeneratePawn(hunterDef, null);
+                }
+                finally
+                {
+                    TitanPawnGuard.EndAllowed();
+                }
                 GenSpawn.Spawn(hunter, loc, map, Rot4.Random);
 
                 // 【关键】赋予永久猎杀人类状态 (红名敌对)

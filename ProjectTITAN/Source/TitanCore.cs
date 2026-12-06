@@ -587,8 +587,15 @@ namespace ProjectTITAN
             if (!RCellFinder.TryFindRandomPawnEntryCell(out spawnLoc, map, CellFinder.EdgeRoadChance_Friendly)) return;
 
             TitanPawnGuard.BeginAllowed();
-            Pawn ally = PawnGenerator.GeneratePawn(leaderKind, null);
-            TitanPawnGuard.EndAllowed();
+            Pawn ally;
+            try
+            {
+                ally = PawnGenerator.GeneratePawn(leaderKind, null);
+            }
+            finally
+            {
+                TitanPawnGuard.EndAllowed();
+            }
             if (allyFaction != null) ally.SetFaction(allyFaction); else ally.SetFaction(null);
 
             HediffDef buffDef = DefDatabase<HediffDef>.GetNamedSilentFail("TITAN_TitanReinforcementBuff");

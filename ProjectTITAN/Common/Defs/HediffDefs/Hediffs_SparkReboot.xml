@@ -17,9 +17,9 @@
 					</li>
 				</capMods>
 				<naturalHealingFactor>100.0</naturalHealingFactor>
-				<statOffsets>
+				<statFactors>
 					<IncomingDamageFactor>0</IncomingDamageFactor>
-				</statOffsets>
+				</statFactors>
 			</li>
 		</stages>
 

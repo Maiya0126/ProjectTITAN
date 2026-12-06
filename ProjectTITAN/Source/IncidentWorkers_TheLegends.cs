@@ -29,8 +29,15 @@ namespace ProjectTITAN
             PawnGenerationRequest req = new PawnGenerationRequest(kind, null,
                 fixedBiologicalAge: 50f, fixedChronologicalAge: 500f, allowDowned: true);
             TitanPawnGuard.BeginAllowed();
-            Pawn matriarch = PawnGenerator.GeneratePawn(req);
-            TitanPawnGuard.EndAllowed();
+            Pawn matriarch;
+            try
+            {
+                matriarch = PawnGenerator.GeneratePawn(req);
+            }
+            finally
+            {
+                TitanPawnGuard.EndAllowed();
+            }
             matriarch.Name = new Verse.NameSingle(kind.label);
             GenSpawn.Spawn(matriarch, spawnLoc, map, Rot4.Random);
 
@@ -68,10 +75,17 @@ namespace ProjectTITAN
             if (!RCellFinder.TryFindRandomPawnEntryCell(out spawnCenter, map, CellFinder.EdgeRoadChance_Animal)) return false;
 
             TitanPawnGuard.BeginAllowed();
-            Pawn warlord = PawnGenerator.GeneratePawn(new PawnGenerationRequest(
-                PawnKindDef.Named("TITAN_Warlord"), null,
-                fixedBiologicalAge: 50f, fixedChronologicalAge: 500f, allowDowned: true));
-            TitanPawnGuard.EndAllowed();
+            Pawn warlord;
+            try
+            {
+                warlord = PawnGenerator.GeneratePawn(new PawnGenerationRequest(
+                    PawnKindDef.Named("TITAN_Warlord"), null,
+                    fixedBiologicalAge: 50f, fixedChronologicalAge: 500f, allowDowned: true));
+            }
+            finally
+            {
+                TitanPawnGuard.EndAllowed();
+            }
             warlord.Name = new Verse.NameSingle("TITAN_Name_Warlord".Translate());
             GenSpawn.Spawn(warlord, spawnCenter, map, Rot4.Random);
 
@@ -125,9 +139,16 @@ namespace ProjectTITAN
 
             PawnKindDef walkerKind = PawnKindDef.Named("TITAN_VoidWalker");
             TitanPawnGuard.BeginAllowed();
-            Pawn walker = PawnGenerator.GeneratePawn(new PawnGenerationRequest(walkerKind, null,
-                fixedBiologicalAge: 50f, fixedChronologicalAge: 500f, allowDowned: true));
-            TitanPawnGuard.EndAllowed();
+            Pawn walker;
+            try
+            {
+                walker = PawnGenerator.GeneratePawn(new PawnGenerationRequest(walkerKind, null,
+                    fixedBiologicalAge: 50f, fixedChronologicalAge: 500f, allowDowned: true));
+            }
+            finally
+            {
+                TitanPawnGuard.EndAllowed();
+            }
             walker.Name = new Verse.NameSingle("TITAN_Name_VoidWalker".Translate());
             GenSpawn.Spawn(walker, walkerLoc, map, Rot4.Random);
 

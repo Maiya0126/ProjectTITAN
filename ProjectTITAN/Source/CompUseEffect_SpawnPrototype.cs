@@ -59,8 +59,15 @@ namespace ProjectTITAN
                 );
 
                 TitanPawnGuard.BeginAllowed();
-                Pawn newPawn = PawnGenerator.GeneratePawn(request);
-                TitanPawnGuard.EndAllowed();
+                Pawn newPawn;
+                try
+                {
+                    newPawn = PawnGenerator.GeneratePawn(request);
+                }
+                finally
+                {
+                    TitanPawnGuard.EndAllowed();
+                }
                 if (newPawn.Name is NameSingle ns && ns.Numerical)
                     newPawn.Name = new NameSingle("0号原型体·曙光");
                 GenSpawn.Spawn(newPawn, spawnLoc, map, WipeMode.Vanish);

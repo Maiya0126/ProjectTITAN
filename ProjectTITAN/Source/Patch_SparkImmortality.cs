@@ -34,6 +34,10 @@ namespace ProjectTITAN
             {
                 return HandlePrototypeDeath(__instance);
             }
+            else if (defName == "TITAN_ZeroRace")
+            {
+                return HandleZeroDeath(__instance);
+            }
             else if (defName == "TITAN_Warlord" || defName == "TITAN_VoidWalker" || defName == "TITAN_Matriarch")
             {
                 return HandleTitanDeath(__instance);
@@ -70,6 +74,7 @@ namespace ProjectTITAN
             catch (Exception ex)
             {
                 Log.Error("[ProjectTITAN] Spark death handler error: " + ex.ToString());
+                return true;
             }
 
             return false;
@@ -103,6 +108,41 @@ namespace ProjectTITAN
             catch (Exception ex)
             {
                 Log.Error("[ProjectTITAN] Prototype death handler error: " + ex.ToString());
+                return true;
+            }
+
+            return false;
+        }
+
+        private static bool HandleZeroDeath(Pawn pawn)
+        {
+            if (pawn.health.hediffSet.HasHediff(HediffDef.Named("TITAN_ZeroSlumber"))) return false;
+
+            try
+            {
+                if (!pawn.Downed)
+                {
+                    HealthUtility.DamageUntilDowned(pawn, false);
+                }
+
+                List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
+                for (int i = hediffs.Count - 1; i >= 0; i--)
+                {
+                    if (hediffs[i] is Hediff_Injury)
+                    {
+                        pawn.health.RemoveHediff(hediffs[i]);
+                    }
+                }
+
+                Hediff slumber = HediffMaker.MakeHediff(HediffDef.Named("TITAN_ZeroSlumber"), pawn);
+                pawn.health.AddHediff(slumber);
+
+                Messages.Message("Message_Zero_SlumberStarted".Translate(), pawn, MessageTypeDefOf.NeutralEvent);
+            }
+            catch (Exception ex)
+            {
+                Log.Error("[ProjectTITAN] Zero death handler error: " + ex.ToString());
+                return true;
             }
 
             return false;
@@ -139,6 +179,7 @@ namespace ProjectTITAN
             catch (Exception ex)
             {
                 Log.Error("[ProjectTITAN] Titan death handler error: " + ex.ToString());
+                return true;
             }
 
             return false;
