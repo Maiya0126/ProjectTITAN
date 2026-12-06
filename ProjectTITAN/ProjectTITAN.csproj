@@ -64,6 +64,7 @@
     <Compile Include="Source\CompUseEffect_SpawnSpark.cs" />
     <Compile Include="Source\GameComponent_CodexTracker.cs" />
     <Compile Include="Source\GameComponent_ThrumboHerdTracker.cs" />
+    <Compile Include="Source\GameComponent_KingsBloodlinePresence.cs" />
     <Compile Include="Source\ProjectTITAN_API.cs" />
     <Compile Include="Source\TitanEvents.cs" />
     <Compile Include="Source\IncidentWorkers_TheLegends.cs" />

@@ -84,10 +84,11 @@
 	<HediffDef>
 		<defName>TITAN_KingsBloodline</defName>
 		<label>王者血脉</label>
-		<description>0号原型体的完全觉醒状态。</description>
+		<description>王者血脉在全身流淌，在她半透的敲击兽角上，金色脉络格外闪耀。\n\n【自身】\n近战每秒伤害+20\n移动速度+3.0\n承受伤害x20%\n\n【王者恩赐】\n以持有者为中心25格内，所有殖民地成员与驯服的敲击兽获得王者恩赐。</description>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(255, 215, 0)</defaultLabelColor>
 		<isBad>false</isBad>
+		<defaultInstallPart>Head</defaultInstallPart>
 		<stages>
 			<li>
 				<statOffsets>
@@ -101,7 +102,7 @@
 		</stages>
 		<comps>
 			<li Class="ProjectTITAN.HediffCompProperties_KingsAura">
-				<radius>15</radius>
+				<radius>25</radius>
 			</li>
 			<li Class="ProjectTITAN.HediffCompProperties_ZeroWhisper" />
 			<li Class="ProjectTITAN.HediffCompProperties_ZeroDecree" />
@@ -112,23 +113,26 @@
 	<HediffDef>
 		<defName>TITAN_Buff_KingsGrace</defName>
 		<label>王者恩赐</label>
-		<description>受到0号觉醒光环的鼓舞。</description>
+		<description>沐浴在王者血脉的恩泽中。近战更有力，步伐更轻，伤口愈合更快。\n\n近战每秒伤害+8\n移动速度+0.8\n承受伤害x88%\n自然愈合x1.8</description>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(255, 215, 0)</defaultLabelColor>
 		<isBad>false</isBad>
 		<comps>
 			<li Class="HediffCompProperties_Disappears">
-				<disappearsAfterTicks>200</disappearsAfterTicks>
+				<disappearsAfterTicks>90</disappearsAfterTicks>
 				<showRemainingTime>false</showRemainingTime>
 			</li>
 		</comps>
 		<stages>
 			<li>
 				<statOffsets>
-					<MoveSpeed>0.5</MoveSpeed>
-					<MeleeDPS>0.2</MeleeDPS>
+					<MeleeDPS>8</MeleeDPS>
+					<MoveSpeed>0.8</MoveSpeed>
 				</statOffsets>
-				<naturalHealingFactor>2.0</naturalHealingFactor>
+				<statFactors>
+					<IncomingDamageFactor>0.88</IncomingDamageFactor>
+				</statFactors>
+				<naturalHealingFactor>1.8</naturalHealingFactor>
 			</li>
 		</stages>
 	</HediffDef>

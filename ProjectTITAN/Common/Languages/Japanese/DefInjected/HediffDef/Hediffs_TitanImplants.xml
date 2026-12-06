@@ -7,9 +7,9 @@
   <TITAN_Implant_VerdantSpine.label>ヴァーダント脊索（変異）</TITAN_Implant_VerdantSpine.label>
   <TITAN_Implant_VerdantSpine.description>遺伝子変異により強化された脊椎神経。</TITAN_Implant_VerdantSpine.description>
   <TITAN_KingsBloodline.label>王者の血脈</TITAN_KingsBloodline.label>
-  <TITAN_KingsBloodline.description>0号プロトタイプの完全覚醒状態。</TITAN_KingsBloodline.description>
+  <TITAN_KingsBloodline.description>王者の血脈が全身を巡り、半透明のスランボの角では金色の脈がひときわ輝く。\n\n【自身】\n近接毎秒ダメージ+20\n移動速度+3.0\n被ダメージx20%\n\n【王者の恩恵】\n保持者を中心に25マス以内のコロニー構成員と飼い慣らしたスランボが王者の恩恵を得る。</TITAN_KingsBloodline.description>
   <TITAN_Buff_KingsGrace.label>王者の恩恵</TITAN_Buff_KingsGrace.label>
-  <TITAN_Buff_KingsGrace.description>0号の覚醒オーラに鼓舞される。</TITAN_Buff_KingsGrace.description>
+  <TITAN_Buff_KingsGrace.description>王者の血脈の恩恵に浴している。打撃は重く、足取りは軽く、傷は早く塞がる。\n\n近接毎秒ダメージ+8\n移動速度+0.8\n被ダメージx88%\n自然治癒x1.8</TITAN_Buff_KingsGrace.description>
   <TITAN_RapidGrowth.label>代謝過剰</TITAN_RapidGrowth.label>
   <TITAN_RapidGrowth.description>新陳代謝が猛烈に加速している。</TITAN_RapidGrowth.description>
 </LanguageData>

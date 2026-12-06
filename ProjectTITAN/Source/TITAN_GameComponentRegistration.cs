@@ -49,6 +49,7 @@ namespace ProjectTITAN
             anyAdded |= EnsureComponent<GameComponent_CodexTracker>(game);
             anyAdded |= EnsureComponent<GameComponent_ThrumboHerdTracker>(game);
             anyAdded |= EnsureComponent<TitanGameComponent>(game);
+            anyAdded |= EnsureComponent<GameComponent_KingsBloodlinePresence>(game);
             if (anyAdded)
             {
                 TITAN_CodexMod.ApplySettingsToIncidentDefs();

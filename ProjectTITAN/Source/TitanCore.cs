@@ -708,7 +708,7 @@ namespace ProjectTITAN
         {
             Pawn pawn = this.Pawn;
             if (pawn.Map == null || !pawn.Spawned) return;
-            if (tickCounter++ % 300 == 0)
+            if (tickCounter++ % 60 == 0)
             {
                 HediffDef buff = DefDatabase<HediffDef>.GetNamedSilentFail("TITAN_Buff_KingsGrace");
                 if (buff != null)
@@ -727,7 +727,12 @@ namespace ProjectTITAN
                             {
                                 Pawn p = things[i] as Pawn;
                                 if (p != null && p != pawn && !p.Dead && p.Faction == pawn.Faction)
-                                    p.health.GetOrAddHediff(buff).Severity = 1.0f;
+                                {
+                                    Hediff grace = p.health.GetOrAddHediff(buff);
+                                    grace.Severity = 1.0f;
+                                    HediffComp_Disappears disappears = grace.TryGetComp<HediffComp_Disappears>();
+                                    if (disappears != null) disappears.ticksToDisappear = 90;
+                                }
                             }
                         }
                     }
