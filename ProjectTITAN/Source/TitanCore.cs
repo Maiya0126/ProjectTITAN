@@ -681,7 +681,14 @@ namespace ProjectTITAN
             return false;
         }
 
-        // 殖民地内的“敲击兽族类”成员：动物栏 + 人形的零（殖民者栏）
+        // Deep Ranch 与 Bio Ranch 存放动物的建筑，入舱动物会从地图消失但仍在 IThingHolder 容器内
+        private static readonly string[] RanchAnimalHolderDefs =
+        {
+            "DR_Ranch2x2Pod", "DR_Ranch3x2Pod", "DR_Ranch8x6Pod",
+            "BioRanch", "BioRanchHuge", "SimpleRanch"
+        };
+
+        // 殖民地内的“敲击兽族类”成员：动物栏 + 人形的零（殖民者栏）+ 牧场建筑舱内
         public static IEnumerable<Pawn> ColonyThrumboKindPawns(Map map)
         {
             foreach (Pawn p in map.mapPawns.SpawnedColonyAnimals)
@@ -691,6 +698,23 @@ namespace ProjectTITAN
             foreach (Pawn p in map.mapPawns.FreeColonistsSpawned)
             {
                 if (IsThrumboKind(p)) yield return p;
+            }
+            for (int d = 0; d < RanchAnimalHolderDefs.Length; d++)
+            {
+                ThingDef def = DefDatabase<ThingDef>.GetNamedSilentFail(RanchAnimalHolderDefs[d]);
+                if (def == null) continue;
+                foreach (Thing building in map.listerThings.ThingsOfDef(def))
+                {
+                    if (!(building is IThingHolder holder)) continue;
+                    List<Thing> held = new List<Thing>();
+                    ThingOwnerUtility.GetAllThingsRecursively(holder, held);
+                    for (int i = 0; i < held.Count; i++)
+                    {
+                        Pawn p = held[i] as Pawn;
+                        if (p != null && !p.Dead && p.Faction == Faction.OfPlayer && IsThrumboKind(p))
+                            yield return p;
+                    }
+                }
             }
         }
     }
